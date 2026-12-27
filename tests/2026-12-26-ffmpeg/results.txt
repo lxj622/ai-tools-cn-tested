@@ -1,0 +1,12 @@
+source size=4999379
+x264_crf18	size=6070714	time=8166ms	ssim=All:0.979921 psnr=average:41.304819
+x264_crf23	size=2430991	time=7685ms	ssim=All:0.956947 psnr=average:37.748373
+x264_crf28	size=1013186	time=4578ms	ssim=All:0.914529 psnr=average:34.492747
+x264_crf32	size=524416	time=6263ms	ssim=All:0.859867 psnr=average:32.123175
+preset_ultrafast	size=18643208	time=11873ms	ssim=All:0.946925
+preset_veryfast	size=2430991	time=11629ms	ssim=All:0.956947
+preset_medium	size=3597341	time=17806ms	ssim=All:0.975881
+preset_slow	size=3613711	time=22012ms	ssim=All:0.976687
+x265_crf23	size=2978597	time=18218ms	ssim=All:0.974393
+x265_crf28	size=1344116	time=8474ms	ssim=All:0.950781
+scale480_crf28	size=490781	time=1881ms	ssim=All:0.845902
