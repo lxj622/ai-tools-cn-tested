@@ -26,6 +26,10 @@
 
 ## 实用工具与免费资源
 
+| 工具 | 一句话结论 | 许可证 | 官方地址 | 实测文章 |
+|---|---|---|---|---|
+| FFmpeg 7.1 | 一行命令把 5MB 视频压到 1MB，CRF 和 preset 怎么选 | LGPL 2.1+（含 x264/x265 的构建按 GPL） | [官网](https://ffmpeg.org/download.html) | [阅读](https://laoliushice.blogspot.com/2026/12/ffmpeg-video-compress-test.html) |
+
 - [新手建博客选 Blogger 还是 WordPress](https://laoliushice.blogspot.com/2026/12/blogger-vs-wordpress-beginner.html)
 - [26 个正规免费影视、音乐、电子书和游戏平台](https://laoliushice.blogspot.com/2026/12/free-legal-resources-2026.html)
 
