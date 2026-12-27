@@ -29,9 +29,11 @@
 | 工具 | 一句话结论 | 许可证 | 官方地址 | 实测文章 |
 |---|---|---|---|---|
 | FFmpeg 7.1 | 一行命令把 5MB 视频压到 1MB，CRF 和 preset 怎么选 | LGPL 2.1+（含 x264/x265 的构建按 GPL） | [官网](https://ffmpeg.org/download.html) | [阅读](https://laoliushice.blogspot.com/2026/12/ffmpeg-video-compress-test.html) |
+| MinerU 4.5.6 | PDF/扫描件转 Markdown：免费本地可跑，清晰扫描件 3 档都全对，standard 最稳但 CPU 上慢约 10 倍 | Apache 2.0 + 附加条款（见 LICENSE.md） | [GitHub](https://github.com/opendatalab/MinerU) | [阅读](https://laoliushice.blogspot.com/2026/12/mineru-pdf-to-markdown-test.html) |
 
 - [新手建博客选 Blogger 还是 WordPress](https://laoliushice.blogspot.com/2026/12/blogger-vs-wordpress-beginner.html)
 - [26 个正规免费影视、音乐、电子书和游戏平台](https://laoliushice.blogspot.com/2026/12/free-legal-resources-2026.html)
+- [Blogger 子域名改名：旧链接还能打开吗](https://laoliushice.blogspot.com/2026/12/blogger-subdomain-rename-old-links.html)
 
 ---
 说明：只收录亲手测过的工具，只放官方地址；许可证、免费额度以官方为准。文章由作者与 AI 一起实测整理。仅为信息分享，请遵守所在地法律法规与各网站服务条款。
